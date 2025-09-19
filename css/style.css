@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+table{
+    border-collapse: collapse;
+    margin-top: 20px;
+    border: 1px #ccc solid;
+}
+
+th,td{
+    padding: 20px;
+    border: 1px black solid;
+    border: 2px white solid;
+}
+
+th:nth-child(1){
+background-color: rgba(225, 225, 225, 0.807);
+}
+
+th:nth-child(2){
+background-color:gray;
+color: white;
+}
+
+th:nth-child(3){
+background-color: red;
+color: white;
+}
+
+th:nth-child(4){
+background-color: rgb(47, 255, 68);
+color: white;
+}
+
+.colorida{
+    background-color:rgba(220, 220, 220, 0.481);
+}
+
+.item{
+    width: 30px;
+}
+
+.botoes1{
+    border: 1px #ccc solid;
+    padding: 7px;
+    background-color: white;
+    color:blueviolet;
+    cursor: pointer;
+}
+
+.botoes2{
+    border: 1px #ccc solid;
+    padding: 7px;
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+
+.texto{
+    width: 200px;
+}
+
