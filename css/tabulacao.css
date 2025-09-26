@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+table{
+    border-collapse: collapse;
+    margin-top: 20px;
+    border: 1px #ccc solid;
+}
+
+.cabecalho{
+    color: #aeaeae;
+}
+th,td{
+    padding: 20px;
+    border: 1px black solid;
+    border: 2px white solid;
+}
+
+th:nth-child(2){
+background-color:#7Ebff2;
+color: white;
+}
+
+th:nth-child(3){
+background-color: #4a87ec;
+color: white;
+}
+
+th:nth-child(4){
+background-color: #7073ec;
+color: white;
+}
+
+.colorida{
+    background-color:rgba(220, 220, 220, 0.481);
+}
+
+.item{
+    width: 30px;
+}
+
+.botoes1 {
+    border: 1px #ccc solid;
+    padding: 7px;
+    background-color: #7Ebff2; 
+    color: white;
+    cursor: pointer;
+}
+
+.botoes2 {
+    border: 1px #ccc solid;
+    padding: 7px;
+    background-color: #4a87ec; 
+    color: white;
+    cursor: pointer;
+}
+
+.botoes3 {
+    border: 1px #ccc solid;
+    padding: 7px;
+    background-color: #7073ec; /* Cor roxa */
+    color: white;
+    cursor: pointer;
+}
+
+
+
+
+.texto{
+    width: 200px;
+}

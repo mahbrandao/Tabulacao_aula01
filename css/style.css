@@ -7,7 +7,7 @@
 table{
     border-collapse: collapse;
     margin-top: 20px;
-    border: 1px #ccc solid;
+    border: 1px #000000 solid;
 }
 
 th,td{
@@ -21,17 +21,17 @@ background-color: rgba(225, 225, 225, 0.807);
 }
 
 th:nth-child(2){
-background-color:gray;
+background-color:#7EBFF2;
 color: white;
 }
 
 th:nth-child(3){
-background-color: red;
+background-color: #4A87EC;
 color: white;
 }
 
 th:nth-child(4){
-background-color: rgb(47, 255, 68);
+background-color: #7073EC;
 color: white;
 }
 
